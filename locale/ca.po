@@ -209,3 +209,111 @@ msgstr "Registra una clau de seguretat"
 msgctxt "model:ir.action,name:url_register_security_key"
 msgid "Register Security Key"
 msgstr "Registra una clau de seguretat"
+
+msgctxt "field:res.user.webauthn.challenge,attempts:"
+msgid "Attempts"
+msgstr "Intents"
+
+msgctxt "field:res.user.webauthn.challenge,challenge:"
+msgid "Challenge"
+msgstr "Desafí"
+
+msgctxt "field:res.user.webauthn.challenge,completed_at:"
+msgid "Completed At"
+msgstr "Data i hora de finalització"
+
+msgctxt "field:res.user.webauthn.challenge,consumed:"
+msgid "Consumed"
+msgstr "Consumit"
+
+msgctxt "field:res.user.webauthn.challenge,created_at:"
+msgid "Created At"
+msgstr "Data de registre"
+
+msgctxt "field:res.user.webauthn.challenge,desktop_token_hash:"
+msgid "Desktop Token Hash"
+msgstr "Hash del token d'escriptori"
+
+msgctxt "field:res.user.webauthn.challenge,expires_at:"
+msgid "Expires At"
+msgstr "Data i hora de caducitat"
+
+msgctxt "field:res.user.webauthn.challenge,flow:"
+msgid "Flow"
+msgstr "Flux"
+
+msgctxt "field:res.user.webauthn.challenge,initiator:"
+msgid "Initiating IP Address"
+msgstr "Adreça IP d'inici"
+
+msgctxt "field:res.user.webauthn.challenge,initiator_user_agent:"
+msgid "Initiating User Agent"
+msgstr "Agent d'usuari d'inici"
+
+msgctxt "field:res.user.webauthn.challenge,mobile_token_hash:"
+msgid "Mobile Token Hash"
+msgstr "Hash del token mòbil"
+
+msgctxt "field:res.user.webauthn.challenge,purpose:"
+msgid "Purpose"
+msgstr "Propòsit"
+
+msgctxt "field:res.user.webauthn.challenge,status:"
+msgid "Status"
+msgstr "Estat"
+
+msgctxt "field:res.user.webauthn.challenge,status_reason:"
+msgid "Status Reason"
+msgstr "Motiu de l'estat"
+
+msgctxt "field:res.user.webauthn.challenge,token:"
+msgid "Legacy Token"
+msgstr "Token anterior"
+
+msgctxt "field:res.user.webauthn.challenge,user:"
+msgid "User"
+msgstr "Usuari"
+
+msgctxt "field:res.user.webauthn.credential,aaguid:"
+msgid "AAGUID"
+msgstr "AAGUID"
+
+msgctxt "model:res.user.webauthn.challenge,string:"
+msgid "User Webauthn Challenge"
+msgstr "Desafiament WebAuthn de l’usuari"
+
+msgctxt "model:res.user.webauthn.credential,string:"
+msgid "Security Key"
+msgstr "Clau de seguretat"
+
+msgctxt "selection:res.user.webauthn.challenge,flow:"
+msgid "Login"
+msgstr "Nom d’usuari"
+
+msgctxt "selection:res.user.webauthn.challenge,flow:"
+msgid "Preferences"
+msgstr "Preferències"
+
+msgctxt "selection:res.user.webauthn.challenge,purpose:"
+msgid "Authentication"
+msgstr "Autenticació"
+
+msgctxt "selection:res.user.webauthn.challenge,purpose:"
+msgid "Registration"
+msgstr "Registre"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Cancelled"
+msgstr "Cancel·lat"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Completed"
+msgstr "Completat"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Pending"
+msgstr "Pendent"
