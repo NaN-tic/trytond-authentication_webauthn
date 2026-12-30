@@ -209,3 +209,111 @@ msgstr "Registrar una clave de seguridad"
 msgctxt "model:ir.action,name:url_register_security_key"
 msgid "Register Security Key"
 msgstr "Registrar una clave de seguridad"
+
+msgctxt "field:res.user.webauthn.challenge,attempts:"
+msgid "Attempts"
+msgstr "Intentos"
+
+msgctxt "field:res.user.webauthn.challenge,challenge:"
+msgid "Challenge"
+msgstr "Desafío"
+
+msgctxt "field:res.user.webauthn.challenge,completed_at:"
+msgid "Completed At"
+msgstr "Fecha y hora de finalización"
+
+msgctxt "field:res.user.webauthn.challenge,consumed:"
+msgid "Consumed"
+msgstr "Consumido"
+
+msgctxt "field:res.user.webauthn.challenge,created_at:"
+msgid "Created At"
+msgstr "Fecha de registro"
+
+msgctxt "field:res.user.webauthn.challenge,desktop_token_hash:"
+msgid "Desktop Token Hash"
+msgstr "Hash del token de escritorio"
+
+msgctxt "field:res.user.webauthn.challenge,expires_at:"
+msgid "Expires At"
+msgstr "Fecha y hora de caducidad"
+
+msgctxt "field:res.user.webauthn.challenge,flow:"
+msgid "Flow"
+msgstr "Flujo"
+
+msgctxt "field:res.user.webauthn.challenge,initiator:"
+msgid "Initiating IP Address"
+msgstr "Dirección IP de inicio"
+
+msgctxt "field:res.user.webauthn.challenge,initiator_user_agent:"
+msgid "Initiating User Agent"
+msgstr "Agente de usuario de inicio"
+
+msgctxt "field:res.user.webauthn.challenge,mobile_token_hash:"
+msgid "Mobile Token Hash"
+msgstr "Hash del token móvil"
+
+msgctxt "field:res.user.webauthn.challenge,purpose:"
+msgid "Purpose"
+msgstr "Propósito"
+
+msgctxt "field:res.user.webauthn.challenge,status:"
+msgid "Status"
+msgstr "Estado"
+
+msgctxt "field:res.user.webauthn.challenge,status_reason:"
+msgid "Status Reason"
+msgstr "Motivo del estado"
+
+msgctxt "field:res.user.webauthn.challenge,token:"
+msgid "Legacy Token"
+msgstr "Token anterior"
+
+msgctxt "field:res.user.webauthn.challenge,user:"
+msgid "User"
+msgstr "Usuario"
+
+msgctxt "field:res.user.webauthn.credential,aaguid:"
+msgid "AAGUID"
+msgstr "AAGUID"
+
+msgctxt "model:res.user.webauthn.challenge,string:"
+msgid "User Webauthn Challenge"
+msgstr "Desafío WebAuthn del usuario"
+
+msgctxt "model:res.user.webauthn.credential,string:"
+msgid "Security Key"
+msgstr "Clave de seguridad"
+
+msgctxt "selection:res.user.webauthn.challenge,flow:"
+msgid "Login"
+msgstr "Nombre de usuario"
+
+msgctxt "selection:res.user.webauthn.challenge,flow:"
+msgid "Preferences"
+msgstr "Preferencias"
+
+msgctxt "selection:res.user.webauthn.challenge,purpose:"
+msgid "Authentication"
+msgstr "Autenticación"
+
+msgctxt "selection:res.user.webauthn.challenge,purpose:"
+msgid "Registration"
+msgstr "Registro"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Completed"
+msgstr "Completado"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Expired"
+msgstr "Caducado"
+
+msgctxt "selection:res.user.webauthn.challenge,status:"
+msgid "Pending"
+msgstr "Pendiente"
